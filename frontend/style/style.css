@@ -1,0 +1,39 @@
+.card{
+    display:flex ;
+    justify-content: center;
+    align-items:center;
+    width: 400px;
+    backdrop-filter: blur(20px);
+    border: 2px solid rgba(255, green, blue, .2);
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../image/img.jpg);
+}
+
+
+.btn-login{
+
+    background-color: rgb(245, 244, 246);
+    text-align: center;
+    border: none;
+}
+.btn-login:hover{
+    background-color: blueviolet;
+}
+input{
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color:azure;
+}
+input::placeholder{
+    color: aliceblue;
+}
+input:hover{
+    border: none;
+}
